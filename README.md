@@ -81,7 +81,7 @@ $ life --progress
 ```
 
 <!-- LIFE-PROGRESS:START -->
-⏳ Week 1,523 of 4,142 | ███████░░░░░░░░░░░░░ | 36.8% (data: 2024)
+⏳ Week 1,524 of 4,142 | ███████░░░░░░░░░░░░░ | 36.8% (data: 2024)
 <!-- LIFE-PROGRESS:END -->
 
 ---
